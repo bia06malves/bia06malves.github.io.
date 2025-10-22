@@ -1,0 +1,50 @@
+body{
+  display: flex;
+  justify-content: center; /* centraliza horizontalmente */
+  align-items: center;     /* centraliza verticalmente */
+  height: 100vh;           /* ocupa a altura inteira da tela */
+  margin: 0;
+}
+#titulo,
+#acrescentar,
+#subtrair,
+#resetar{
+    border: none;
+    outline: none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: auto;
+}
+
+#titulo{
+top: 45%;
+left: 50%;
+text-align: center;
+word-break: break-all;
+width: 300px;
+}
+#resultado{
+    align-items: center;
+    
+   
+}
+#acrescentar,
+#subtrair,
+#resetar{
+    cursor: pointer ;
+}
+
+#acrescentar{
+    left: 48%;
+
+}
+#subtrair{
+    left: 52%;
+
+}
+#resetar{
+    top: 57%;
+
+}
